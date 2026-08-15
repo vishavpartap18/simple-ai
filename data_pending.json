@@ -1,0 +1,7 @@
+{
+  "tasks": [
+    {"task_id": "run_research", "name": "run_research", "status": "queued"},
+    {"task_id": "draft_landing", "name": "draft_landing", "status": "queued"},
+    {"task_id": "draft_outreach", "name": "draft_outreach", "status": "queued"}
+  ]
+}
